@@ -1,0 +1,65 @@
+{
+  "name": "pi-morse-provider",
+  "version": "0.1.0",
+  "description": "Morse provider extension for pi coding agent: private, OpenAI-compatible inference for open-weight models (DeepSeek, GLM, Kimi, Qwen and more)",
+  "type": "module",
+  "main": "index.ts",
+  "types": "index.ts",
+  "files": [
+    "index.ts",
+    "models.ts",
+    "CHANGELOG.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "author": "Morse <https://trymorse.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trymorse/pi-morse-provider.git"
+  },
+  "bugs": {
+    "url": "https://github.com/trymorse/pi-morse-provider/issues"
+  },
+  "homepage": "https://github.com/trymorse/pi-morse-provider#readme",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "pi-coding-agent",
+    "provider",
+    "morse",
+    "openai-compatible",
+    "private-inference",
+    "private-inference",
+    "deepseek",
+    "glm",
+    "kimi",
+    "qwen",
+    "llm"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "update-models": "node scripts/update-models.mjs",
+    "prepublishOnly": "npm run typecheck && npm run test"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "^1.7.0",
+    "@earendil-works/pi-coding-agent": "^1.7.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
